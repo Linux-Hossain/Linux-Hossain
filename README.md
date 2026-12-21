@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm LinuxHossain
 
-<!--
-**Linux-Hossain/Linux-Hossain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack systems engineer building high-speed payment automation gateways, digital top-up platforms, and Android companion tooling.
 
-Here are some ideas to get you started:
+### Core Focus
+- **Payment Automation**: Self-hosted MFS gateways (**LinuxPay**), real-time SMS webhook relays, and instant checkout APIs
+- **Top-Up Platforms**: Laravel & Python high-concurrency top-up APIs, UID verification, and automated order fulfillment
+- **Android & Systems**: Lightweight Android background services, OTA release pipelines, and Linux server infrastructure
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured
+- **[LinuxPay](https://github.com/Linux-Hossain/LinuxPay)** — Official LinuxPay SMS companion app & OTA release channel
+
+### Connect
+- Website: [linuxhossain.cyou](https://linuxhossain.cyou/)
