@@ -1,0 +1,53 @@
+<svg width="900" height="310" viewBox="0 0 900 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes glow { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.35; } }
+    .dot { animation: glow 2s ease-in-out infinite; }
+    .h { font-family: 'Segoe UI', system-ui, sans-serif; font-weight: 700; font-size: 18px; fill: #f8fafc; }
+    .p { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; fill: #94a3b8; }
+    .tag { font-family: 'JetBrains Mono', monospace; font-size: 11px; fill: #cbd5e1; }
+  </style>
+
+  <!-- Card 1 -->
+  <rect x="2" y="2" width="438" height="144" rx="14" fill="#0d152a" stroke="#243056" stroke-width="1.5"/>
+  <rect x="2" y="2" width="438" height="4" rx="2" fill="#5952fc"/>
+  <circle cx="28" cy="34" r="5" fill="#5952fc" class="dot"/>
+  <text x="44" y="40" class="h">Payment Automation (LinuxPay)</text>
+  <text x="24" y="68" class="p">Self-hosted MFS gateways, real-time SMS webhook relays,</text>
+  <text x="24" y="88" class="p">instant checkout APIs &amp; dynamic client theme syncing.</text>
+  <rect x="24" y="106" width="66" height="22" rx="6" fill="#172042"/><text x="35" y="121" class="tag">PHP 8</text>
+  <rect x="98" y="106" width="76" height="22" rx="6" fill="#172042"/><text x="108" y="121" class="tag">Android</text>
+  <rect x="182" y="106" width="84" height="22" rx="6" fill="#172042"/><text x="192" y="121" class="tag">Webhooks</text>
+
+  <!-- Card 2 -->
+  <rect x="460" y="2" width="438" height="144" rx="14" fill="#0d152a" stroke="#243056" stroke-width="1.5"/>
+  <rect x="460" y="2" width="438" height="4" rx="2" fill="#00bdbb"/>
+  <circle cx="486" cy="34" r="5" fill="#00bdbb" class="dot"/>
+  <text x="502" y="40" class="h">Full-Stack Web &amp; Admin Suites</text>
+  <text x="482" y="68" class="p">Production React, Next.js, Node.js &amp; Laravel dashboards</text>
+  <text x="482" y="88" class="p">for AI page automation, coaching &amp; digital storefronts.</text>
+  <rect x="482" y="106" width="62" height="22" rx="6" fill="#172042"/><text x="494" y="121" class="tag">React</text>
+  <rect x="552" y="106" width="72" height="22" rx="6" fill="#172042"/><text x="562" y="121" class="tag">Node.js</text>
+  <rect x="632" y="106" width="76" height="22" rx="6" fill="#172042"/><text x="642" y="121" class="tag">Laravel</text>
+
+  <!-- Card 3 -->
+  <rect x="2" y="164" width="438" height="144" rx="14" fill="#0d152a" stroke="#243056" stroke-width="1.5"/>
+  <rect x="2" y="164" width="438" height="4" rx="2" fill="#38bdf8"/>
+  <circle cx="28" cy="196" r="5" fill="#38bdf8" class="dot"/>
+  <text x="44" y="202" class="h">High-Concurrency Top-Up APIs</text>
+  <text x="24" y="230" class="p">Sub-2s Python fulfillment engines, UID player verification,</text>
+  <text x="24" y="250" class="p">proxy resilience &amp; automated Telegram storefront bots.</text>
+  <rect x="24" y="268" width="70" height="22" rx="6" fill="#172042"/><text x="35" y="283" class="tag">Python</text>
+  <rect x="102" y="268" width="78" height="22" rx="6" fill="#172042"/><text x="112" y="283" class="tag">FastAPI</text>
+  <rect x="188" y="268" width="84" height="22" rx="6" fill="#172042"/><text x="198" y="283" class="tag">Telegram</text>
+
+  <!-- Card 4 -->
+  <rect x="460" y="164" width="438" height="144" rx="14" fill="#0d152a" stroke="#243056" stroke-width="1.5"/>
+  <rect x="460" y="164" width="438" height="4" rx="2" fill="#a855f7"/>
+  <circle cx="486" cy="196" r="5" fill="#a855f7" class="dot"/>
+  <text x="502" y="202" class="h">Android OTA &amp; Edge Infra</text>
+  <text x="482" y="230" class="p">Android 14+ foreground services, GitHub OTA updaters,</text>
+  <text x="482" y="250" class="p">Cloudflare Workers, Docker &amp; Linux server orchestration.</text>
+  <rect x="482" y="268" width="76" height="22" rx="6" fill="#172042"/><text x="492" y="283" class="tag">Java/SDK</text>
+  <rect x="566" y="268" width="70" height="22" rx="6" fill="#172042"/><text x="577" y="283" class="tag">Docker</text>
+  <rect x="644" y="268" width="92" height="22" rx="6" fill="#172042"/><text x="653" y="283" class="tag">Cloudflare</text>
+</svg>
