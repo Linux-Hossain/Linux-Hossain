@@ -1,77 +1,66 @@
-<div align="center">
+<div align="left">
 
-<!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:062347,100:5952fc&height=210&section=header&text=LinuxHossain&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Payment%20Automation%20%E2%80%A2%20Android%20%26%20Bots&descAlignY=58&descSize=16" width="100%" />
+# LinuxHossain
 
-<!-- Animated Typing Tagline -->
-<a href="https://linuxhossain.cyou/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=5952FC&center=true&vCenter=true&width=680&lines=Full-Stack+Web+(React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Laravel);Self-Hosted+Payment+Gateways+(LinuxPay+SMS+%26+OTA);High-Concurrency+Python+APIs+%26+Telegram+Bots;Linux+%E2%80%A2+Cloudflare+%E2%80%A2+Android+%E2%80%A2+Reverse+Engineering" alt="Typing SVG" />
-</a>
+**Systems, Payment Automation & Full-Stack Engineering**
 
-<br/>
-
-<a href="https://linuxhossain.cyou/"><img src="https://img.shields.io/badge/Portal-linuxhossain.cyou-5952fc?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-<a href="https://github.com/Linux-Hossain/LinuxPay/releases/latest"><img src="https://img.shields.io/badge/Download-LinuxPay%20APK-062347?style=for-the-badge&logo=android&logoColor=3DDC84" /></a>
-<img src="https://komarev.com/ghpvc/?username=Linux-Hossain&label=Profile%20Views&color=5952fc&style=for-the-badge" alt="Profile Views" />
+<a href="https://linuxhossain.cyou/"><img src="https://img.shields.io/badge/linuxhossain.cyou-5952fc?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" /></a>
+<a href="https://github.com/Linux-Hossain/LinuxPay/releases/latest"><img src="https://img.shields.io/badge/LinuxPay%20APK-v1.2.0-062347?style=flat-square&logo=android&logoColor=3DDC84" alt="LinuxPay APK" /></a>
+<img src="https://komarev.com/ghpvc/?username=Linux-Hossain&label=Views&color=5952fc&style=flat-square" alt="Profile Views" />
 
 </div>
 
 ---
 
-### What I Engineer
+### Engineering Focus
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4>💳 Payment Automation (LinuxPay)</h4>
-      Self-hosted MFS gateways, real-time SMS webhook relays, instant checkout APIs &amp; dynamic client theming.
+      Self-hosted MFS payment gateways, real-time SMS webhook relays, instant checkout APIs, and dynamic client theming.
     </td>
     <td width="50%" valign="top">
-      <h4>⚛️ Full-Stack Apps &amp; Admin Panels</h4>
-      React, Node.js, TypeScript &amp; Tailwind dashboards for coaching management, AI page automation &amp; top-up stores.
+      <h4>⚛️ Full-Stack Web Apps</h4>
+      Production React, Next.js, Node.js, TypeScript &amp; Tailwind admin panels for coaching, AI page automation, and storefronts.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>⚡ High-Speed APIs &amp; Telegram Bots</h4>
-      Python/FastAPI top-up fulfillment engines, UID verification pipelines &amp; automated Telegram order/admin bots.
+      <h4>⚡ Top-Up APIs &amp; Bots</h4>
+      High-concurrency Python &amp; Laravel fulfillment engines, UID verification pipelines, and automated Telegram bots.
     </td>
     <td width="50%" valign="top">
-      <h4>📱 Android &amp; Edge Infrastructure</h4>
-      Android 14+ background services, GitHub OTA auto-updaters, Cloudflare Workers, Docker &amp; Linux servers.
+      <h4>📱 Android &amp; Edge Infra</h4>
+      Android 14+ background services, GitHub OTA auto-updaters, Cloudflare Workers, Docker, and Linux servers.
     </td>
   </tr>
 </table>
 
 ---
 
-### Tech Stack
+### Contribution Activity
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,ts,tailwind,php,laravel,python,java,androidstudio,mysql,mongodb,linux,docker,cloudflare,git&perline=8" alt="Tech Stack" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Linux-Hossain&bg_color=0d1117&color=94a3b8&line=5952fc&point=ffffff&area=true&area_color=5952fc&hide_border=true" width="100%" alt="Contribution Activity Graph" />
 </div>
 
 ---
 
-### GitHub Analytics
+### Stack
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Linux-Hossain&show_icons=true&theme=tokyonight&hide_border=true&bg_color=062347&title_color=5952fc&icon_color=5952fc&text_color=e2e8f0" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Linux-Hossain&theme=tokyonight&hide_border=true&background=062347&ring=5952fc&fire=5952fc&currStreakLabel=e2e8f0" alt="GitHub Streak" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,ts,tailwind,php,laravel,python,java,androidstudio,mysql,mongodb,linux,docker,cloudflare,git&theme=dark&perline=8" alt="Tech Stack" />
 </div>
 
 ---
 
-### Highlighted Work
+### Repositories
 
-| Project | Stack &amp; Scope | Access |
+| Project | Summary | Access |
 |---|---|---|
-| **LinuxPay** | Android SMS companion app, dynamic webhook theming &amp; GitHub OTA releases | [Public Release](https://github.com/Linux-Hossain/LinuxPay/releases/latest) |
+| **LinuxPay** | Official LinuxPay SMS companion app, dynamic webhook theming &amp; GitHub OTA releases | [Release](https://github.com/Linux-Hossain/LinuxPay/releases/latest) |
 | **LinuxTopUp API** | High-concurrency Python top-up &amp; UID fulfillment engine | Private |
-| **Page AI &amp; Coaching Suites** | React + Node.js full-stack management platforms &amp; admin panels | Private |
-| **TopUp &amp; Admin Bots** | Automated Telegram storefront &amp; admin control bots | Private |
-| **wifi-root** | Wireless auditing &amp; Termux setup utilities | [Public Repo](https://github.com/Linux-Hossain/wifi-root) |
-| **OneShot** | Pixie Dust / WPS auditing toolkit | [Public Repo](https://github.com/Linux-Hossain/OneShot) |
-
-<!-- Animated Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5952fc,100:062347&height=110&section=footer" width="100%" />
+| **Page AI &amp; Coaching Suites** | React + Node.js full-stack management platforms &amp; admin dashboards | Private |
+| **wifi-root** | Wireless auditing &amp; Termux setup utilities | [Repo](https://github.com/Linux-Hossain/wifi-root) |
+| **OneShot** | Pixie Dust / WPS auditing toolkit | [Repo](https://github.com/Linux-Hossain/OneShot) |
