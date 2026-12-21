@@ -1,35 +1,74 @@
 <div align="center">
 
-# LinuxHossain
+<!-- Animated Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:062347,100:5952fc&height=210&section=header&text=LinuxHossain&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systems%20%E2%80%A2%20Payment%20Automation%20%E2%80%A2%20Android%20Tooling&descAlignY=58&descSize=16" width="100%" />
 
-**Systems Engineer • Payment Automation • Game Top-Up Infrastructure • Android Tooling**
+<!-- Animated Typing Tagline -->
+<a href="https://linuxhossain.cyou/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=5952FC&center=true&vCenter=true&width=640&lines=Building+Self-Hosted+Payment+Gateways+(LinuxPay);High-Concurrency+Top-Up+APIs+%26+Automation;Android+Background+Services+%26+OTA+Pipelines;Linux+%E2%80%A2+Cloudflare+%E2%80%A2+Reverse+Engineering" alt="Typing SVG" />
+</a>
 
-[![Website](https://img.shields.io/badge/Website-linuxhossain.cyou-5952fc?style=for-the-badge&logo=google-chrome&logoColor=white)](https://linuxhossain.cyou/)
-[![LinuxPay](https://img.shields.io/badge/Release-LinuxPay%20SMS-062347?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Linux-Hossain/LinuxPay/releases/latest)
+<br/>
+
+<a href="https://linuxhossain.cyou/"><img src="https://img.shields.io/badge/Portal-linuxhossain.cyou-5952fc?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
+<a href="https://github.com/Linux-Hossain/LinuxPay/releases/latest"><img src="https://img.shields.io/badge/Download-LinuxPay%20APK-062347?style=for-the-badge&logo=android&logoColor=3DDC84" /></a>
+<img src="https://komarev.com/ghpvc/?username=Linux-Hossain&label=Profile%20Views&color=5952fc&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
 ---
 
-### What I Build
-- **Payment Automation & MFS Gateways** — Self-hosted payment panels ([LinuxPay](https://github.com/Linux-Hossain/LinuxPay)), real-time SMS webhook relays, and instant checkout APIs
-- **High-Concurrency Top-Up Backends** — Laravel & Python fulfillment engines, UID verification pipelines, and automated voucher/order routing
-- **Android Companion Tooling** — Persistent background SMS listeners, GitHub OTA auto-updaters, and dynamic webhook-driven UI theming
-- **Linux & Edge Infrastructure** — Reverse-proxy orchestration, cPanel/Docker deployments, and low-latency API tuning
+### What I Engineer
 
-### Core Stack
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>💳 Payment Automation (LinuxPay)</h4>
+      Self-hosted MFS payment gateways, real-time SMS webhook relays, instant checkout APIs &amp; dynamic client theming.
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚡ Top-Up &amp; Fulfillment Engines</h4>
+      High-concurrency Laravel &amp; Python APIs, UID verification, automated voucher routing &amp; zero-captcha proxy flows.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📱 Android Companion Tooling</h4>
+      Persistent foreground SMS services, GitHub OTA auto-updaters &amp; Android 14+ hardened background receivers.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🛡️ Linux &amp; Edge Infrastructure</h4>
+      cPanel/Docker automation, Cloudflare Workers, TLS/header tuning &amp; low-latency API reverse engineering.
+    </td>
+  </tr>
+</table>
 
-### Highlighted Repositories
-| Repository | Focus |
-|---|---|
-| **[LinuxPay](https://github.com/Linux-Hossain/LinuxPay)** | Official LinuxPay SMS companion app, dynamic webhook theming & OTA releases |
-| **[wifi-root](https://github.com/Linux-Hossain/wifi-root)** | Wireless auditing & Termux setup utilities |
-| **[appsdownload](https://github.com/Linux-Hossain/appsdownload)** | Curated Android & desktop utility builds archive |
+---
+
+### Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,python,java,androidstudio,mysql,linux,docker,cloudflare,git,github,vscode&perline=6" alt="Tech Stack" />
+</div>
+
+---
+
+### GitHub Analytics
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Linux-Hossain&show_icons=true&theme=tokyonight&hide_border=true&bg_color=062347&title_color=5952fc&icon_color=5952fc&text_color=e2e8f0" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Linux-Hossain&theme=tokyonight&hide_border=true&background=062347&ring=5952fc&fire=5952fc&currStreakLabel=e2e8f0" alt="GitHub Streak" />
+</div>
+
+---
+
+### Featured Repositories
+
+| Project | Description | Link |
+|---|---|---|
+| **LinuxPay** | Official LinuxPay SMS companion app, dynamic webhook theming &amp; GitHub OTA releases | [View Release](https://github.com/Linux-Hossain/LinuxPay/releases/latest) |
+| **wifi-root** | Wireless auditing &amp; Termux setup utilities | [View Repo](https://github.com/Linux-Hossain/wifi-root) |
+| **OneShot** | Pixie Dust / WPS auditing toolkit | [View Repo](https://github.com/Linux-Hossain/OneShot) |
+
+<!-- Animated Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5952fc,100:062347&height=110&section=footer" width="100%" />
