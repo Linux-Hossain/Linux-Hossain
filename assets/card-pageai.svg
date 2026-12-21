@@ -12,7 +12,7 @@
   <text x="20" y="36" font-family="Segoe UI, sans-serif" font-weight="700" font-size="17" fill="#f8fafc">PageAI Suite</text>
   <rect x="348" y="18" width="74" height="24" rx="12" fill="#172042" stroke="#a855f7" stroke-opacity="0.7"/>
   <text x="385" y="34" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#a855f7">v1.0</text>
-  <text x="20" y="66" font-family="Segoe UI, sans-serif" font-size="12.5" fill="#94a3b8">Full-stack AI page &amp; customer automation admin dashboard.</text>
+  <text x="20" y="66" font-family="Segoe UI, sans-serif" font-size="12.5" fill="#94a3b8">Full-stack AI page and customer automation admin dashboard.</text>
   <circle cx="26" cy="102" r="4.5" fill="#a855f7" class="dot"/>
   <text x="38" y="106" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#cbd5e1">React • Node.js</text>
   <text x="420" y="106" text-anchor="end" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="700" fill="#a855f7" class="arrow">Explore →</text>
