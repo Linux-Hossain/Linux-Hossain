@@ -1,0 +1,56 @@
+<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060d1f"/>
+      <stop offset="55%" stop-color="#0b1736"/>
+      <stop offset="100%" stop-color="#191645"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5952fc"/>
+      <stop offset="50%" stop-color="#00bdbb"/>
+      <stop offset="100%" stop-color="#5952fc"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#5952fc" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes shimmer { 0% { stroke-dashoffset: 180; } 100% { stroke-dashoffset: 0; } }
+    .dot { animation: pulse 1.6s ease-in-out infinite; }
+    .scan { stroke-dasharray: 90 90; animation: shimmer 4s linear infinite; }
+    .title { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 800; font-size: 46px; fill: #ffffff; letter-spacing: -1px; }
+    .sub { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 15px; fill: #94a3b8; }
+    .pill { font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; fill: #e2e8f0; }
+  </style>
+  <rect width="900" height="230" rx="16" fill="url(#bgGrad)" stroke="#263159" stroke-width="1.5"/>
+  <rect width="900" height="230" rx="16" fill="url(#grid)"/>
+  <circle cx="790" cy="60" r="110" fill="#5952fc" fill-opacity="0.14"/>
+  <circle cx="140" cy="190" r="90" fill="#00bdbb" fill-opacity="0.10"/>
+  <line x1="28" y1="2" x2="872" y2="2" stroke="url(#accentGrad)" stroke-width="3" class="scan"/>
+
+  <!-- Status Pill -->
+  <rect x="44" y="34" width="248" height="28" rx="14" fill="#0f1b3d" stroke="#5952fc" stroke-opacity="0.6"/>
+  <circle cx="62" cy="48" r="4.5" fill="#00bdbb" class="dot"/>
+  <text x="76" y="52" class="pill">AVAILABLE • SYSTEMS &amp; PAYMENTS</text>
+
+  <!-- Main Heading -->
+  <text x="44" y="114" class="title">LinuxHossain</text>
+  <text x="44" y="146" class="sub">Full-Stack Engineer • Payment Automation • Top-Up APIs &amp; Android</text>
+
+  <!-- Bottom Tech Pills -->
+  <rect x="44" y="170" width="94" height="28" rx="8" fill="#162044" stroke="#334155"/>
+  <text x="61" y="188" class="pill">React / Next</text>
+  <rect x="148" y="170" width="84" height="28" rx="8" fill="#162044" stroke="#334155"/>
+  <text x="163" y="188" class="pill">Node.js</text>
+  <rect x="242" y="170" width="84" height="28" rx="8" fill="#162044" stroke="#334155"/>
+  <text x="256" y="188" class="pill">Laravel</text>
+  <rect x="336" y="170" width="78" height="28" rx="8" fill="#162044" stroke="#334155"/>
+  <text x="352" y="188" class="pill">Python</text>
+  <rect x="424" y="170" width="88" height="28" rx="8" fill="#162044" stroke="#334155"/>
+  <text x="438" y="188" class="pill">Android</text>
+
+  <!-- Right Terminal Badge -->
+  <rect x="650" y="166" width="208" height="32" rx="10" fill="#5952fc"/>
+  <text x="680" y="186" class="pill" fill="#ffffff">https://linuxhossain.cyou</text>
+</svg>
