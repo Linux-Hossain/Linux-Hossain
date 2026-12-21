@@ -42,7 +42,10 @@
 ### Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Linux-Hossain&bg_color=0d1117&color=94a3b8&line=5952fc&point=ffffff&area=true&area_color=5952fc&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+  <img src="https://ghchart.rshah.org/5952fc/Linux-Hossain" width="100%" alt="LinuxHossain Contribution Chart" />
+  <br/><br/>
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Linux-Hossain&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=5952fc&icon_color=5952fc&text_color=e2e8f0" alt="GitHub Stats" />
+  <img height="155" src="https://streak-stats.demolab.com/?user=Linux-Hossain&theme=tokyonight&hide_border=true&background=0d1117&ring=5952fc&fire=5952fc&currStreakLabel=e2e8f0" alt="GitHub Streak" />
 </div>
 
 ---
@@ -55,12 +58,14 @@
 
 ---
 
-### Repositories
+### Products &amp; Repositories
 
-| Project | Summary | Access |
+| Project | Version / Scope | Link |
 |---|---|---|
-| **LinuxPay** | Official LinuxPay SMS companion app, dynamic webhook theming &amp; GitHub OTA releases | [Release](https://github.com/Linux-Hossain/LinuxPay/releases/latest) |
-| **LinuxTopUp API** | High-concurrency Python top-up &amp; UID fulfillment engine | Private |
-| **Page AI &amp; Coaching Suites** | React + Node.js full-stack management platforms &amp; admin dashboards | Private |
+| **LinuxPay** | `v1.2.0` — Android SMS companion app, dynamic webhook theming &amp; OTA | [Release](https://github.com/Linux-Hossain/LinuxPay/releases/latest) |
+| **LinuxTopUp-API** | `v3.2` — High-concurrency Python top-up &amp; UID fulfillment engine | [Overview](https://github.com/Linux-Hossain/LinuxTopUp-API) · [Buy](https://linuxhossain.cyou/) |
+| **FaysalTopUp-Storefront** | `v2.0` — Laravel + Filament top-up store &amp; LinuxPay checkout | [Overview](https://github.com/Linux-Hossain/FaysalTopUp-Storefront) · [Buy](https://linuxhossain.cyou/) |
+| **PageAI-Suite** | `v1.0` — React + Node.js AI page automation dashboard | [Overview](https://github.com/Linux-Hossain/PageAI-Suite) · [Buy](https://linuxhossain.cyou/) |
+| **TopUp-Telegram-Suite** | `v2.0` — Automated Telegram top-up storefront &amp; admin bot | [Overview](https://github.com/Linux-Hossain/TopUp-Telegram-Suite) · [Buy](https://linuxhossain.cyou/) |
 | **wifi-root** | Wireless auditing &amp; Termux setup utilities | [Repo](https://github.com/Linux-Hossain/wifi-root) |
 | **OneShot** | Pixie Dust / WPS auditing toolkit | [Repo](https://github.com/Linux-Hossain/OneShot) |
