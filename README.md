@@ -31,12 +31,12 @@
 ### Products &amp; Featured Work
 
 <div align="center">
-  <a href="https://github.com/Linux-Hossain/LinuxPay"><img width="48%" src="https://raw.githubusercontent.com/Linux-Hossain/Linux-Hossain/main/assets/card-linuxpay.svg?v=5" /></a>
-  <a href="https://github.com/Linux-Hossain/LinuxTopUp-API"><img width="48%" src="https://raw.githubusercontent.com/Linux-Hossain/Linux-Hossain/main/assets/card-linuxtopup.svg?v=5" /></a>
-  <a href="https://github.com/Linux-Hossain/FaysalTopUp-Storefront"><img width="48%" src="https://raw.githubusercontent.com/Linux-Hossain/Linux-Hossain/main/assets/card-faysaltopup.svg?v=5" /></a>
-  <a href="https://github.com/Linux-Hossain/PageAI-Suite"><img width="48%" src="https://raw.githubusercontent.com/Linux-Hossain/Linux-Hossain/main/assets/card-pageai.svg?v=5" /></a>
-  <a href="https://github.com/Linux-Hossain/TopUp-Telegram-Suite"><img width="48%" src="https://raw.githubusercontent.com/Linux-Hossain/Linux-Hossain/main/assets/card-telegram.svg?v=5" /></a>
-  <a href="https://github.com/Linux-Hossain/wifi-root"><img width="48%" src="https://raw.githubusercontent.com/Linux-Hossain/Linux-Hossain/main/assets/card-wifiroot.svg?v=5" /></a>
+  <a href="https://github.com/Linux-Hossain/LinuxPay"><img width="48%" src="https://raw.githubusercontent.com/Linux-Hossain/Linux-Hossain/main/assets/v2/card-linuxpay.svg" /></a>
+  <a href="https://github.com/Linux-Hossain/LinuxTopUp-API"><img width="48%" src="https://raw.githubusercontent.com/Linux-Hossain/Linux-Hossain/main/assets/v2/card-linuxtopup.svg" /></a>
+  <a href="https://github.com/Linux-Hossain/FaysalTopUp-Storefront"><img width="48%" src="https://raw.githubusercontent.com/Linux-Hossain/Linux-Hossain/main/assets/v2/card-faysaltopup.svg" /></a>
+  <a href="https://github.com/Linux-Hossain/PageAI-Suite"><img width="48%" src="https://raw.githubusercontent.com/Linux-Hossain/Linux-Hossain/main/assets/v2/card-pageai.svg" /></a>
+  <a href="https://github.com/Linux-Hossain/TopUp-Telegram-Suite"><img width="48%" src="https://raw.githubusercontent.com/Linux-Hossain/Linux-Hossain/main/assets/v2/card-telegram.svg" /></a>
+  <a href="https://github.com/Linux-Hossain/wifi-root"><img width="48%" src="https://raw.githubusercontent.com/Linux-Hossain/Linux-Hossain/main/assets/v2/card-wifiroot.svg" /></a>
 </div>
 
 ---
